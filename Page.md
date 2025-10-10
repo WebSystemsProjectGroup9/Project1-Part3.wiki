@@ -4,12 +4,14 @@
 
 1. Open the project in terminal.
 2. Run the following commands:
+```
    npm install
    npm run build
-
+```
 3. After running the command, a folder named `dist` will appear in project directory.  
-   
+
 This folder contains the static files to be uploaded to S3.
+
 <img width="800" height="auto" alt="image" src="https://github.com/user-attachments/assets/8f04e4ed-8dda-4634-8a35-bcdaae6c7808" />
 
 ## Step 2 – Create an S3 Bucket
