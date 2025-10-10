@@ -15,20 +15,19 @@ Enabling static website hosting and configuring permissions
 Verifying deployment using the provided S3 website endpoint URL
 
 ⚙️ Step 1 – Build the Project
-
-Open the project in your terminal.
+1. Open the project in your terminal
 
 Run the following commands:
 
 npm install
 npm run build
 
+2. Verify the build
 
-After building, a folder named dist will appear in your project directory.
+After running the command, a folder named dist will appear in your project directory.
 This folder contains the static files to be uploaded to S3.
 
-Example Project Structure
-
+3. Example Project Structure
 /project1part-3
  ┣ dist/
  ┣ src/
@@ -37,17 +36,17 @@ Example Project Structure
  ┣ vite.config.js
 
 
-⚠️ Only upload the contents inside the dist/ folder, not the folder itself.
+⚠️ Important: Only upload the contents inside the dist/ folder, not the folder itself.
 
-📷 Screenshot: Insert screenshot of terminal showing npm build and dist folder
+📷 Screenshot: Insert a screenshot of the terminal showing the build command and generated dist folder.
 
 ☁️ Step 2 – Create an S3 Bucket
 
-Log in to your AWS Management Console → Search for S3.
+Log in to the AWS Management Console and search for S3.
 
 Click Create bucket.
 
-Enter a unique name (example: project1-part3-feipei).
+Enter a unique name (for example: project1-part3-feipei).
 
 Choose your AWS Region (e.g., us-east-1).
 
@@ -55,28 +54,28 @@ Uncheck “Block all public access.”
 
 Click Create bucket.
 
-📷 Screenshot: Insert screenshot of S3 bucket creation screen
+📷 Screenshot: Insert a screenshot of the S3 bucket creation screen.
 
 📤 Step 3 – Upload Files
 
-Open your bucket and click Upload.
+Open your newly created bucket.
 
-Upload all files inside the dist/ folder (not the folder itself).
+Click Upload, then select all the files inside the dist/ folder (not the folder itself).
 
-Once uploaded, go to Properties → Static website hosting.
+Go to Properties → Static website hosting.
 
-Enable static website hosting
+Enable Static website hosting and set:
 
-Set Index document: index.html
+Index document: index.html
 
-Set Error document: index.html (important for React Router)
+Error document: index.html (important for React Router)
 
-📷 Screenshot: Insert screenshot showing uploaded files and static hosting settings
+📷 Screenshot: Insert a screenshot showing the uploaded files and static hosting settings.
 
 🔐 Step 4 – Set Bucket Policy
 
-To make your website public, go to Permissions → Bucket Policy and paste the following JSON policy:
-(Replace project1-part3-feipei with your own bucket name.)
+To make your website public, go to Permissions → Bucket Policy and paste the following JSON policy.
+Replace project1-part3-feipei with your actual bucket name.
 
 {
   "Version": "2012-10-17",
@@ -92,40 +91,40 @@ To make your website public, go to Permissions → Bucket Policy and paste the f
 }
 
 
-Click Save changes to apply the policy.
+Then click Save changes.
 
-📷 Screenshot: Insert screenshot of bucket policy editor with JSON applied
+📷 Screenshot: Insert a screenshot of the bucket policy editor with the JSON applied.
 
 🌐 Step 5 – Access the Website
 
-Scroll to the Static website hosting section.
+Scroll down to the Static website hosting section.
 
-Copy the Website endpoint (example below):
+Copy the Website endpoint (for example):
 
 http://project1-part3-feipei.s3-website-us-east-1.amazonaws.com
 
 
-Open this URL in your browser — your website should now load successfully 🎉
+Open this link in your browser — your React website should now load successfully 🎉
 
-📷 Screenshot: Insert screenshot of final running website in browser
+📷 Screenshot: Insert a screenshot of the final running website in the browser.
 
 🧠 Notes & Tips
 
-In your vite.config.js, ensure relative paths are set correctly:
+In your vite.config.js, ensure that relative paths are configured correctly:
 
 export default { base: './' }
 
 
-Both Index document and Error document should be index.html to prevent route refresh issues.
+Both Index document and Error document must be set to index.html to prevent route refresh errors.
 
-When you update your site:
+After updating your project, rebuild and re-upload:
 
 npm run build
 
 
-then re-upload the updated dist files to S3.
+Upload the new dist contents to S3 again.
 
-If you use React Router, make sure the routing mode is compatible with static hosting (e.g., consider HashRouter or keep Error document to index.html).
+If using React Router, use HashRouter or keep Error document as index.html to avoid 404 errors on refresh.
 
 💰 Cost Discussion
 
@@ -133,23 +132,6 @@ AWS S3 static website hosting is part of the Free Tier:
 
 5 GB of storage and 15 GB/month data transfer free for the first 12 months.
 
-After free tier, cost is typically a few cents per month for small websites.
+After that, cost is typically a few cents per month for small projects.
 
-📷 Screenshot: Optional: Insert screenshot of AWS billing/free tier page
-
-🎥 YouTube Video
-
-🎬 Add your YouTube link here demonstrating:
-
-Build process (npm run build)
-
-S3 bucket setup
-
-File upload
-
-Static website hosting configuration
-
-Final running site
-
-Example placeholder:
-[YouTube Demo – Project 1 Part 3 Deployment](https://youtu.be/example-link)
+📷 Screenshot: (Optional) Insert screenshot of AWS billing or Free Tier page.
