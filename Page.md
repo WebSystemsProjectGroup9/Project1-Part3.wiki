@@ -48,3 +48,7 @@ Then click Save changes.
 
 1. Scroll down to the Static website hosting section.  
 2. Copy the Website endpoint and open
+
+# Sceen shot
+<img width="1914" height="911" alt="image" src="https://github.com/user-attachments/assets/d7fcc1d4-664d-4e2a-8aa5-1a9e58091d3f" />
+
