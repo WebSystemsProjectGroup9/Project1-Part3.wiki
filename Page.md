@@ -61,7 +61,7 @@ Then click Save changes.
 1. Scroll down to the Static website hosting section.  
 2. Copy the Website endpoint and open
 
-## Interface
+## Website Interface
 
 <img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/1ec3433a-f0e6-47ba-a2f9-67c3ebd0f0a9" />
 
@@ -78,6 +78,17 @@ Then click Save changes.
 <img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/850ed0cb-862c-4325-9c9d-772ae394389a" />
 
 <img width="1918" height="auto" alt="image" src="https://github.com/user-attachments/assets/a065eb0b-0300-424b-83b0-13b508043a6f" />
+
+
+## Mobile Interface
+
+<img width="1039" height="auto" alt="image" src="https://github.com/user-attachments/assets/64398557-9a9f-4759-b4ee-b789fbb27e0e" />
+
+<img width="434" height="auto" alt="image" src="https://github.com/user-attachments/assets/6f891b4f-80de-48dd-a53b-4d49463a6f83" />
+
+<img width="1349" height="auto" alt="image" src="https://github.com/user-attachments/assets/40c23f2e-c535-4701-9690-55082c8296f7" />
+
+
 
 
 
