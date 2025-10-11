@@ -38,7 +38,7 @@ This folder contains the static files to be uploaded to S3.
 ## Step 4 – Set Bucket Policy
 
 go to Permissions → Bucket Policy and paste the following JSON policy. Replace `websysg9` with actual bucket name.
-
+```
 {
   "Version": "2012-10-17",
   "Statement": [
@@ -51,7 +51,7 @@ go to Permissions → Bucket Policy and paste the following JSON policy. Replace
     }
   ]
 }
-
+```
 Then click Save changes.
 
 <img width="1757" height="auto" alt="image" src="https://github.com/user-attachments/assets/e7c68c2c-1aaa-4108-8281-f88bc8d850c7" />
