@@ -31,12 +31,9 @@ This folder contains the static files to be uploaded to S3.
 1. Open newly created bucket.  
 2. Click Upload, then select all the files inside the `dist/` folder.  
 3. Go to Properties → Static website hosting.  
-4. Enable Static website hosting and set:
-   - Index document: index.html
+4. Enable Static website hosting and set index document & error document
 
-<img width="1784" height="auto" alt="image" src="https://github.com/user-attachments/assets/7e39ef79-42f4-44e6-b6eb-f335d73ba83d" />
-
-<img width="1751" height="auto" alt="image" src="https://github.com/user-attachments/assets/1212b7d4-1409-42c1-a4e3-a5387a6615d9" />
+<img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/11336884-2c22-43d7-a14a-f537b0111809" />
 
 ## Step 4 – Set Bucket Policy
 
@@ -63,6 +60,26 @@ Then click Save changes.
 
 1. Scroll down to the Static website hosting section.  
 2. Copy the Website endpoint and open
+
+## Interface
+
+<img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/1ec3433a-f0e6-47ba-a2f9-67c3ebd0f0a9" />
+
+<img width="1916" height="auto" alt="image" src="https://github.com/user-attachments/assets/f10c27d2-d819-4100-9c58-11735d72b242" />
+
+<img width="1917" height="auto" alt="image" src="https://github.com/user-attachments/assets/48371064-3c2a-45b6-b9b1-6ddfdfbd4696" />
+
+<img width="1913" height="auto" alt="image" src="https://github.com/user-attachments/assets/89311937-1da3-4a00-be30-77d83995954c" />
+
+<img width="1920" height="auto" alt="image" src="https://github.com/user-attachments/assets/6a946b30-941b-4583-9d4b-a7678be77dc0" />
+
+<img width="1917" height="auto" alt="image" src="https://github.com/user-attachments/assets/2d301497-05c5-4208-945c-eec18cdda769" />
+
+<img width="1915" height="auto" alt="image" src="https://github.com/user-attachments/assets/0db13806-16e6-4b2e-ba20-5c5026af90d1" />
+
+
+
+
 
 
 
